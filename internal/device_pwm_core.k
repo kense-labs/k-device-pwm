@@ -1,4 +1,4 @@
-namespace core;
+namespace device_pwm_core;
 
 import std;
 

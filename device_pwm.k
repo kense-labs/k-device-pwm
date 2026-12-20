@@ -1,7 +1,7 @@
 namespace device_pwm;
 
 import std;
-import .internal.core;
+import .internal.device_pwm_core;
 
 struct PwmChannel {
     enabled: bool = true,
@@ -30,5 +30,5 @@ fn set_duty(p: PwmChannel&, duty: i64) -> PwmResult {
         return PwmResult { ok: false, rc: 2, .. };
     }
     p.duty = duty;
-    return PwmResult { ok: true, rc: 0, duty: duty, permille: core::duty_permille(duty, p.period) };
+    return PwmResult { ok: true, rc: 0, duty: duty, permille: device_pwm_core::duty_permille(duty, p.period) };
 }
