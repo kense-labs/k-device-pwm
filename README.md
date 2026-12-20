@@ -1,6 +1,6 @@
 # k-device-pwm
 
-K1130 · 脉宽调制接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1130 · 脉宽调制接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 脉宽调制（PWM）控制器，约束占空比严格落在 0..period 之间并换算千分比占空比，拒绝禁用通道写入。
 
@@ -11,7 +11,7 @@ K1130 · 脉宽调制接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_pwm;`：
 
 ```sh
-k add kense-labs/k-device-pwm --version "^0.1.0"
+k add kense-labs/k-device-pwm --version "^0.1.1"
 k lock
 k audit
 ```
