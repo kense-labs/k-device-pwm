@@ -1,0 +1,8 @@
+{
+  "scope": "脉宽调制（PWM）控制器，约束占空比严格落在 0..period 之间并换算千分比占空比，拒绝禁用通道写入。",
+  "domain": "通道使能、周期 100 与占空比 -1..101 共 32 组 PWM 占空比设定。",
+  "mutant": [
+    "    if duty < 0 || duty > p.period {",
+    "    if duty <= 0 || duty > p.period {"
+  ]
+}
