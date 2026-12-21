@@ -16,13 +16,13 @@ struct PwmResult {
     permille: i64  = 0,
 }
 
-fn pwm_diagnostic(rc: i64) -> const u8[:] {
+inline fn pwm_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "PWM channel disabled or invalid period"; }
     return "PWM duty cycle out of 0..period bounds";
 }
 
-fn set_duty(p: PwmChannel&, duty: i64) -> PwmResult {
+inline fn set_duty(p: PwmChannel&, duty: i64) -> PwmResult {
     if !p.enabled || p.period <= 0 {
         return PwmResult { ok: false, rc: 1, .. };
     }
